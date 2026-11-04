@@ -42,9 +42,12 @@ The launcher profile was then added to `launcher_profiles.json`, and the Iris an
 - Both downloaded mod files and their installed copies matched Modrinth's SHA-512 checksums.
 - Fabric's version metadata inherits from Minecraft 26.3.
 - The launcher profile JSON parses and references the installed Fabric version.
-- In-game startup, the Shader Packs menu, and performance are **not yet verified**. Automated attempts to open the Store launcher did not expose a controllable window.
+- Minecraft 26.3 starts successfully with Fabric Loader 0.20.1, Iris 1.11.7, and Sodium 0.9.2.
+- The startup log identifies the NVIDIA GeForce GTX 1650 and the OpenGL backend.
+- The Iris Shader Packs menu opens and reports **Shaders: No Packs Present**, as expected before creating the first shader pack.
+- Performance has **not yet been benchmarked**. No test world or custom shader pack has been loaded.
 
-## First in-game check
+## Opening the shader menu
 
 1. Open Minecraft Launcher.
 2. Select **Shader Development - Iris 26.3**. If needed, find it under Installations and enable the Modded filter.
@@ -52,7 +55,7 @@ The launcher profile was then added to `launcher_profiles.json`, and the Iris an
 4. Open Options, then Video Settings, and locate Shader Packs.
 5. Confirm that the Shader Packs folder is the development profile's directory listed above.
 
-Record the result in the learning log before starting shader implementation.
+This startup and menu check was completed on 2026-11-04. The Store launcher initially needed to be opened manually; desktop control could then select the profile, start Minecraft, and open the shader menu.
 
 ## Sources
 

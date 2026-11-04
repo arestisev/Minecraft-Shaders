@@ -22,7 +22,7 @@ My project for learning GLSL and building a Minecraft shader pack.
 - GitHub repository connected
 - Fabric, Iris, and Sodium installed for Minecraft 26.3
 - Dedicated 1080p development launcher profile configured
-- In-game launch and Shader Packs menu verification pending
+- Minecraft starts successfully with Iris and Sodium; Shader Packs menu verified
 - Shader implementation has not started
 
 ## Documentation

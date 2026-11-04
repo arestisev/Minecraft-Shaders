@@ -21,10 +21,15 @@ Learn GLSL by developing a Minecraft shader pack using the default textures. Tar
 - Iris loads shader packs written in GLSL.
 - Shader packs contain GPU programs; the project's own shader code has not been written yet.
 
-### Pending verification
+### Runtime verification
 
-The Store launcher did not expose a controllable window during automated launch attempts. The in-game startup test and Shader Packs menu check are still pending. No FPS result has been measured.
+- After the launcher was opened manually, the development profile launched successfully.
+- The startup log confirms Minecraft 26.3, Fabric Loader 0.20.1, Iris 1.11.7, and Sodium 0.9.2.
+- The renderer identifies the NVIDIA GeForce GTX 1650 and uses the OpenGL backend.
+- Video Settings displays Sodium 0.9.2 and Iris 1.11.7.
+- Iris's Shader Packs menu opens successfully and reports that no packs are present.
+- No test world has been loaded and no FPS result has been measured.
 
 ### Next milestone
 
-Confirm Iris starts successfully, then create and test a minimal shader pack with a visible color adjustment. Document the vertex and fragment stages before implementing lighting and shadows.
+Create and test a minimal shader pack with a visible color adjustment. Document the vertex and fragment stages before implementing lighting and shadows.
