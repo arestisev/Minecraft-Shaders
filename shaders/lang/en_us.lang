@@ -1,0 +1,2 @@
+option.WARMTH=Warmth
+option.WARMTH.comment=Adds red and reduces blue in the rendered scene. Set to 0.00 for neutral colors. This is a color filter, not a lighting simulation.

@@ -44,8 +44,9 @@ The launcher profile was then added to `launcher_profiles.json`, and the Iris an
 - The launcher profile JSON parses and references the installed Fabric version.
 - Minecraft 26.3 starts successfully with Fabric Loader 0.20.1, Iris 1.11.7, and Sodium 0.9.2.
 - The startup log identifies the NVIDIA GeForce GTX 1650 and the OpenGL backend.
-- The Iris Shader Packs menu opens and reports **Shaders: No Packs Present**, as expected before creating the first shader pack.
-- Performance has **not yet been benchmarked**. No test world or custom shader pack has been loaded.
+- The Iris Shader Packs menu opens, and the custom **Minecraft-Shaders** pack loads in the test world.
+- The startup log records pipeline creation without shader compilation errors in the inspected reload entries; the user confirmed the world is visible after adding geometry passes.
+- Performance has **not yet been benchmarked**. The Warmth control still needs a visual comparison.
 
 ## Opening the shader menu
 
