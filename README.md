@@ -20,4 +20,12 @@ My project for learning GLSL and building a Minecraft shader pack.
 ## Current progress
 
 - GitHub repository connected
+- Fabric, Iris, and Sodium installed for Minecraft 26.3
+- Dedicated 1080p development launcher profile configured
+- In-game launch and Shader Packs menu verification pending
 - Shader implementation has not started
+
+## Documentation
+
+- [Development environment setup](docs/setup.md)
+- [Learning log](docs/learning-log.md)
