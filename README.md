@@ -17,16 +17,6 @@ My project for learning GLSL and building a Minecraft shader pack.
 - Reflective water
 - Fog and tone mapping
 
-## Current progress
-
-- GitHub repository connected
-- Fabric, Iris, and Sodium installed for Minecraft 26.3
-- Dedicated 1080p development launcher profile configured
-- Minecraft starts successfully with Iris and Sodium; Shader Packs menu verified
-- Basic textured world rendering implemented; visibility confirmed in the test world
-- First final-pass shader implemented with an adjustable warm tint
-- Warmth slider visual comparison and performance measurements are still pending
-
 ## Sources
 
 Shader references and learning resources are collected in [sources](sources/README.md).
